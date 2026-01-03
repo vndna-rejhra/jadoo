@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadoo - Travel Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Volkhov:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Jadoo</div>
+        <ul class="nav-links" id="navMenu">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#hotels">Hotels</a></li>
+            <li><a href="#flights">Flights</a></li>
+            <li><a href="#bookings">Bookings</a></li>
+            <li><a href="#">Login</a></li>
+            <li><button class="btn-signup">Sign up</button></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="tagline">Best Destinations around the world</p>
+            <h1>Travel, enjoy and live a new and full life</h1>
+            <p class="hero-desc">Built Wicket longer admire do barton vanity itself do in it. Preferred to sportsmen it engrossed listening.</p>
+            <div class="hero-btns">
+                <button class="btn-main">Find out more</button>
+                <div class="play-demo">
+                    <span class="play-icon">▶</span>
+                    <span>Play Demo</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="blob-bg"></div>
+            <img src="Screenshot 2026-01-03 170743.png" alt="Traveler" class="main-img">
+        </div>
+    </header>
+
+    <section id="destinations" class="section">
+        <p class="section-tag">Top Selling</p>
+        <h2 class="section-title">Top Destinations</h2>
+        <div class="dest-grid">
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=500')"></div>
+                <div class="card-info">
+                    <div class="card-row"><span>Rome, Italy</span><span>$5.4k</span></div>
+                    <p>📍 10 Days Trip</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=500')"></div>
+                <div class="card-info">
+                    <div class="card-row"><span>London, UK</span><span>$4.2k</span></div>
+                    <p>📍 12 Days Trip</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=500')"></div>
+                <div class="card-info">
+                    <div class="card-row"><span>Full Europe</span><span>$15k</span></div>
+                    <p>📍 28 Days Trip</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hotels" class="section bg-light">
+        <p class="section-tag">Comfort</p>
+        <h2 class="section-title">Luxury Hotels</h2>
+        <div class="hotel-grid">
+            <div class="hotel-item">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500" alt="Hotel">
+                <div class="hotel-details">
+                    <h4>Grand Hyatt</h4>
+                    <p>New York • From $250</p>
+                </div>
+            </div>
+            <div class="hotel-item">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500" alt="Hotel">
+                <div class="hotel-details">
+                    <h4>Seaside Palace</h4>
+                    <p>Maldives • From $400</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="flights" class="section">
+        <p class="section-tag">Sky High</p>
+        <h2 class="section-title">Cheap Flight Deals</h2>
+        <div class="flight-box">
+            <div class="flight-row"><span>✈️ Dubai to Paris</span> <strong>$420</strong></div>
+            <hr>
+            <div class="flight-row"><span>✈️ New York to London</span> <strong>$350</strong></div>
+            <hr>
+            <div class="flight-row"><span>✈️ Tokyo to Sydney</span> <strong>$580</strong></div>
+        </div>
+    </section>
+
+    <section id="bookings" class="section">
+        <div class="booking-container">
+            <div class="booking-steps">
+                <p class="section-tag">Easy and Fast</p>
+                <h2 class="section-title" style="text-align: left;">Book your next trip in 3 easy steps</h2>
+                <div class="step-item">
+                    <div class="step-icon yellow">📍</div>
+                    <div><strong>Choose Destination</strong><p>Find your perfect spot.</p></div>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon orange">💳</div>
+                    <div><strong>Make Payment</strong><p>Safe and secure transactions.</p></div>
+                </div>
+            </div>
+            <div class="booking-visual">
+                <div class="main-card">
+                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400" alt="Greece">
+                    <h3>Trip to Greece</h3>
+                    <p>14-29 June | by Robbin</p>
+                    <div class="icons">🍂 🗺️ ✈️</div>
+                </div>
+                <div class="floating-card">
+                    <div class="avatar"></div>
+                    <div>
+                        <small>Ongoing</small>
+                        <p><strong>Trip to Rome</strong></p>
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
